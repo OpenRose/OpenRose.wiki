@@ -1,3 +1,5 @@
+# Design Decision of Itemz Association
+
 OpenRose supports hosting Itemz in two main ways. Placing Itemz in a project and having an Orphaned Itemz which is not associated with a project.
 
 OpenRose repository shall host zero or more projects. In each Project there will be one to many ItemzType. Each ItemzType will contain many Itemz as part of hierarchy tree node structure. Plus Itemz which are not associated with ItemzType within a Project are considered to be Orphaned Itemz.
