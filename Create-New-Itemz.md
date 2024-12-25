@@ -28,6 +28,8 @@ Now click on Tree View button to see this Itemz in Hierarchycal structural Tree 
 
 ![060 Create Itemz](https://github.com/user-attachments/assets/07d0a5aa-e679-4279-a5b2-e591906400a6)
 
+### Create Sibling Itemz
+
 To Create Sibling Itemz at the same level in the Hierarchy of the selected Itemz, click on Create Sibling Itemz
 
 ![070 Create Itemz](https://github.com/user-attachments/assets/fb0a86dc-c060-4702-84fc-d8fcbd7ac63e)
@@ -42,9 +44,11 @@ Modify it's properties as required and click on Save Button to update newly crea
 
 Now click on Child Itemz button to create new Child Hierarchy Itemz under selected itemz.
 
+Update Child Itemz Record and click on Save Button as las time. 
+
 ![100 Create Itemz](https://github.com/user-attachments/assets/4fce2af4-46f6-42a3-b251-6ccca90710d7)
 
-Update Child Itemz Record and click on Save Button as las time. 
+### Create Child Itemz
 
 Now you should be able to see Newly Created Child Itemz within Tree View. 
 
