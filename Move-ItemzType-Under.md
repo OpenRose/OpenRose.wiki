@@ -1,6 +1,4 @@
-## Move ItemzType Under
-
-ItemzType is container of Itemz Breakdown structure. When we move ItemzType then it will also move all it's contained Itemz breakdown structure.
+In OpenRose, ItemzType is acontainer for Itemz Breakdown structure. When we move ItemzType then system will also move all it's contained Itemz breakdown structure along with it.
 
 ### Move System ItemzType
 
