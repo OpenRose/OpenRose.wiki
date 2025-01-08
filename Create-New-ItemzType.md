@@ -2,6 +2,8 @@
 
 ItemzTypes are defined within Project. By default system creates "Parking Lot" ItemzType and then users can create custom ItemzType based on their project needs. 
 
+### Create ItemzType via Details View
+
 To create new ItemzType, first open the project in Details View. 
 
 ![010 Create Itemztype](https://github.com/user-attachments/assets/f51245c4-2742-483c-879d-047c6ab86667)
@@ -37,3 +39,22 @@ It's now possible to update ItemzType properties from within TreeView.
 NOTE: It's not possible to update properties for "Parking Lot" system ItemzType. 
 
  
+### Create ItemzType via Tree View
+
+In OpenRose, First select the project in TreeView where new ItemzType shall be created.
+
+![090 Create Itemztype](https://github.com/user-attachments/assets/c4de6c01-8cd5-4b9c-b523-c50835e481c1)
+
+Click on button Create Child ItemzType button.
+
+![100 Create Itemztype](https://github.com/user-attachments/assets/4b542068-fb3d-4a48-80ed-c08b4e5abb3b)
+
+New ItemzType with name containing Randon Number shall be added to the project at the bottom of existing ItemzType list.
+
+![110 Create Itemztype](https://github.com/user-attachments/assets/4664db05-e16b-4fa4-8896-cadc987aa116)
+
+**NOTE : Randon Number is used because OpenRose does not support creating two ItemzType with exactly the same name in a single Project.**
+
+Update ItemzType properties like Name, Status and Description as required and click on Save Button
+
+![120 Create Itemztype](https://github.com/user-attachments/assets/f6ef560c-94e1-45a7-b46e-f3f3b71e8b34)
