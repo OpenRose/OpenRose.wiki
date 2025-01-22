@@ -10,9 +10,9 @@ _**OpenRose** is an Open Source - Requirements Management Application_
 
 **[Click Here to go to OpenRose YouTube Channel](https://www.youtube.com/@openroserm)**
 
-Start with OpenRose Introduction Video by Click on image below 
+Click on image below to watch OpenRose Introduction Video.
 
-[<img src="https://i.ytimg.com/vi/P0x3ZaHg8sA/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCXYp_Ee2ycg0Lm_GlntHkGiYBJyQ">](https://youtu.be/3qQzKbfvRPA?feature=shared)
+[<img src="https://i.ytimg.com/vi/P0x3ZaHg8sA/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCXYp_Ee2ycg0Lm_GlntHkGiYBJyQ">](https://www.youtube.com/watch?v=P0x3ZaHg8sA)
 
 ---
 
