@@ -96,3 +96,5 @@ At the time of writing these requirements for baselining, OpenRose did not have 
 
 # Checkout 
  - [[Design Decision of Baselining]]
+- [Blog - Concept of Baseline Requirements](https://openroserm.blogspot.com/2025/01/concept-of-baseline-requirements.html)
+- [YouTube - Baseline Introduction](https://www.youtube.com/watch?v=AYkIypRys6E)
