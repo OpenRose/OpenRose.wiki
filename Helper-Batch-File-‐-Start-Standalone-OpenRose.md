@@ -21,6 +21,8 @@ If you see a SmartScreen warning, follow these steps:
 1. Click on "More info".
 2. Click the "Run anyway" button.
 
+### Public / Private Network Access confirmation
+
 If user is running this application for Individual Usage then there is no need to provide any network access to OpenRose via Public or Private Network. In this scenario we are expecting OpenRose to run as standalone application on user's computer.
 
 Alternatively, you can run the batch file from the Command Prompt:
