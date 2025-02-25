@@ -6,6 +6,19 @@ There are multiple different ways in which OpenRose Application can be deployed.
 
 We expect many users to use OpenRose on their own computer for their individual usage and this method might come very handy. In this method, user of OpenRose will not require to install and configure Web Application Host like IIS. 
 
+## Video Details
+
+**[Click Here to go to OpenRose YouTube Video](https://www.youtube.com/watch?v=yuGIZtxsXIA)**
+
+Click on image below to watch OpenRose Introduction Video.
+
+[<img src="https://i.ytimg.com/vi/yuGIZtxsXIA/hqdefault.jpg?sqp=-oaymwE2CNACELwBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhdIF0oXTAP&rs=AOn4CLC8Nc8bvXzaH_4xk9Ip1l4e8bU6dw">](https://www.youtube.com/watch?v=yuGIZtxsXIA)
+
+## Prerequisite
+
+- .NET Runtime 
+- SQL Server DB / Access to SQL Server.
+
 ## Running the Applications
 
 To start both `OpenRose.API` and `OpenRose.WebUI` applications, follow these steps:
