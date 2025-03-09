@@ -131,6 +131,19 @@ Copied Requirement:
    - Incrementing copy numbers can create concurrency issues if multiple users attempt to copy elements simultaneously.
    - Using a random CopyID mitigates these concurrency issues and ensures smooth operation.
 
+---
+
+## Design Decisions: Orphan Itemz / Requirements copy is not supported
+
+Orphan Itemz copy will not be supported to start with. Team agreed that requirements to create copies of Orphan Itemz will be very very low. Also there will be a workaround by which user can move Orphan Itemz to a project and then create a copy of the same if needed.
+
+Technically it can be easily done but we would also like users to not use Orphan Itemz bucket to manage requirements. OpenRose Team recommends to use a separate project in which such Itemz should to placed as it will also enable users to take advantage of Hierarchy and Traceability. 
+
+
+
+
+
+
 
 
 
