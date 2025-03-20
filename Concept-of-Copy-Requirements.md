@@ -139,6 +139,15 @@ Orphan Itemz copy will not be supported to start with. Team agreed that requirem
 
 Technically it can be easily done but we would also like users to not use Orphan Itemz bucket to manage requirements. OpenRose Team recommends to use a separate project in which such Itemz should to placed as it will also enable users to take advantage of Hierarchy and Traceability. 
 
+---
+
+## Design Decisions: Support copy of empty Project and ItemzType 
+
+In few scenarios, users of OpenRose may require us to support copying 'Empty Project' and 'Empty ItemzType' that does not contain any requirements. So we are going to support it as part of current proposed Copy Requirements concept. This may be useful in cases where one user / team is responsible to create structure as template for new Project and others who are going to work on requirements management for actual project will have to start by copying structure from template project into their own actual project. 
+
+One other observation was that when user copies Project, then we support full copy for all data below project that includes ItemzType. Now it's possible that ItemzType within the project may not contain any requirements and so essentially it's considered to be empty ItemzType. We still have to support creating copy of that virtually empty ItemzType when we copy Project. This is the reason we decided to anyway support copying ItemzType even though it does not contain any requirements. This way, we keep it smooth for our users to use OpenRose by allowing Copy of Requirements including empty Projects and empty Itemztype.
+
+
 
 
 
