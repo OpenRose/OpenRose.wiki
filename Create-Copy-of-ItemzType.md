@@ -40,6 +40,8 @@ Pick any Requirements Itemz from the copied ItemzType, then select Change Histor
 | ![080 ChangeEvent shows Copied](https://github.com/user-attachments/assets/e36791e5-926d-4ad5-a1c6-eb4d7b0d2883) |
 |:--------------------:|
 
+This is how users can create copy of ItemzType data including child Itemz Requirements Breakdown Structure. 
+
 ### Concept of Copy Requirements
 
 To learn more about the Concept of Copy, please refer to [Concept of Copy Requirements](Concept-of-Copy-Requirements)
