@@ -11,7 +11,7 @@ So if the Project is selected then OpenRose shall export entire Project’s requ
 
 If ItemzType is selected then OpenRose shall export requirements breakdown structure data for a single ItemzType. It will not export any data for Project or other ItemzType within that project. 
 
-If requirement is selected then OpenRose shall export select requirement and all it’s child requirements breakdown structure. This is nothing but requirements hierarchy data below that select requirement. 
+If requirement is selected then OpenRose shall export select requirement and all it’s child requirements breakdown structure. This is nothing but requirements hierarchy data under the  selected requirement.
 
 The highest most hierarchical record type that we allow to be selected for exporting data from OpenRose will be a single “Project”. If user want’s to export multiple projects then they have to export each project separately. In future version we may support exporting multiple projects together in a single operation. 
 
@@ -44,9 +44,9 @@ We should also keep in mind that there are three main types of data that we supp
 On the other hand if we are exporting only Requirement Itemz then in that case exporting Field Values should only include data for type Requirement Itemz.
 
 ## Exporting Traceability data
-All traceability data for the requirements that are in the scope of the set of requirements data that is selected for exporting should be included in the output file. Any traceability links outside of the select set of requirements data for exporting should not be included. 
+All traceability data for the requirements that are in the scope of the set of requirements data that is selected for exporting should be included in the output file. Any traceability links outside of the "selected set of requirements data for exporting" should not be included. 
 
-Circular traces should be identified and ignored for exporting. Example of circular traces would be that “A” links to “B” links to “C” which links back to “A”. So now when we export the data we will find following trace links.
+Circular traces should be identified and ignored from exporting. Example of circular traces would be that “A” links to “B” links to “C” which links back to “A”. So now when we export the data we will find following trace links.
 
 | From Trace | To Trace | Already Included |
 |------------|---------|------------------|
@@ -69,13 +69,13 @@ Initially, we will NOT support exporting data based on filtering criteria. We be
 An example of filtering criteria would be, export requirements data where Status is In-Progress, or Export requirements data where Status is New and Priority is High. Well in such case, it’s not easy to understand Hierarchy of requirements being exported. Because requirements that satisfies filtering criteria may not have any established hierarchy between them and so it does not work well for importing them into another project / repository. Due to this, we decided not to export data by filtering criteria but to always export entire Requirements Breakdown Structure to allow data to be imported back. 
 
 ## Exporting from a Baseline
-OpenRose supports Baselines to be created by “Project” or by “ItemzType”. When Baselines are created then it takes snapshot of data including traceability of in scope requirements for the entire requirements breakdown structure identified by either “Project” or “ItemzType”. 
+OpenRose supports Baselines to be created by “Project” or by “ItemzType”. When Baselines are created then it takes snapshot of data including traceability of "in scope requirements" for the entire requirements breakdown structure identified by either, “Project” OR “ItemzType”.
 
 So the way we support exporting data from the “Project”, in similar ways,  we should also allow exporting of data based on “Baseline”. That said, any data exported via baseline can not be imported back as “Baseline”. This is because Baselines are supposed to be always sitting under a Project and it refers back to Project Data as it’s Parent. Exported Baseline can be imported back as new “Project” OR “ItemzType” OR “Itemz” with it’s child requirements breakdown structure.  
 
 Though there is a need to indicate in the exported data that the primary selection of the record was of type Baseline but when we import it we should import it as a new Project. Same way if the primary exported record type is a “Baseline ItemzType” then we should allow it to be imported back as “ItemzType” in a OpenRose Project. Same way if the primary exported record type is a “Baseline Itemz” then we should allow it to be imported back as “Itemz” in a OpenRose project.
 
-With respect to Baseline Itemz Traceability, we should include all the trace data that is in scope of the selected baseline records that we are exporting. This means any traceability data that has from and to trace to baseline requirements in scope of the exported data shall be included in the export. Also we will not export circular traces multiple times if they are found in the data set that we are exporting. 
+With respect to Baseline Itemz Traceability, we should include all the trace data that are "in scope of the selected baseline records" that we are exporting. This means any traceability data that has from and to trace to baseline requirements in scope of the exported data shall be included in the export. Also we will not export circular traces multiple times if they are found in the data set that we are exporting. 
 
 ## Exporting Baseline with Excluded Requirements (Itemz)
 Post capturing baseline, users of OpenRose can decide upon which requirements to be included and which requirements should be excluded from the baseline. As per the Baseline feature implementation, when a parent requirement is excluded then all it’s child requirements breakdown structure is also marked as excluded. Due to this, we always are able to maintain a legitimate hierarchy structure in the baseline. That means, for all included “Baseline Requirements Itemz” we will not have any of them being left out as unparented. This enables us to maintain hierarchy structure in the exported JSON file as well and then use the same for importing in the target repository.  
@@ -110,7 +110,10 @@ Consider using Copy feature over exporting and importing data into the same repo
 * Project
 * ItemzType
 * Requirements (including child requirements breakdown structure). 
-Once data is successfully copied then user can rename copied data name as well as move it to another place if copied data is of type "ItemzType" or "Requirements Itemz". 
+
+Once data is successfully copied then user can rename "copied data name" as well as move it to another place if copied data is either "ItemzType" OR "Requirements Itemz". (Copied Project can not be moved as it's already created under the top level repository node). 
+
+
 
 
 
