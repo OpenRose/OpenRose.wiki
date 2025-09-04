@@ -17,6 +17,8 @@ Provide ID of the Requirements Management Baseline and click on "Submit" button.
 
 Verify that correct Requirements Management Baseline has been selected and then click on "Export Selected Baseline" button.
 
+Verify that correct Requirements Management Baseline has been selected. Then choose your export filtering option via checkbox "Only export BaselineItemz marked for Inclusion". Then click on "Export Selected Baseline" button.
+
 | ![040 Export Baseline Screen Shots](https://github.com/user-attachments/assets/12b2dd0e-ccdb-4e09-b75e-e78cc74058a4)|
 |:--------------------:|
 
