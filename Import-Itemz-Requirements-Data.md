@@ -28,7 +28,20 @@ Select target ItemzType from by providing it's ID and then click on "SUBMIT" but
 
 Verify that target ItemzType has been select and chose true / false option for "Place imported data at the Bottom of existing child list". Then click on "Import Now" button. 
 
-<img width="787" height="663" alt="050 Import Itemz Screen Shots" src="https://github.com/user-attachments/assets/fa693186-b70b-444f-9e51-604b880ec43e" />
-
-| ![040 Import Itemz Screen Shots](https://github.com/user-attachments/assets/31e38b85-82a6-4ff7-9dd5-e09ae5c84268)|
+| ![050 Import Itemz Screen Shots](https://github.com/user-attachments/assets/fa693186-b70b-444f-9e51-604b880ec43e)|
 |:--------------------:|
+
+
+Summary of imported Requirements Itemz data shall appear. Click on "OK" button. 
+
+| ![060 Import Itemz Screen Shots](https://github.com/user-attachments/assets/1f094bf4-9672-4b0c-93a0-b4128bf0a7c1)|
+|:--------------------:|
+
+
+Verify that Itemz's Requirements Data has been imported successfully. 
+
+| ![060 Import Itemz Screen Shots](https://github.com/user-attachments/assets/cbc8f6a2-188a-479d-9722-d3d2d5cae207)|
+|:--------------------:|
+
+## Importing under existing Itemz
+
