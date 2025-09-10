@@ -117,8 +117,6 @@ In a separate window, Identify target FIRST and SECOND Itemz records between whi
 
 Select target FIRST Itemz from by providing it's ID and then click on "SUBMIT" button. 
 
-<img width="1297" height="642" alt="160 Import Itemz Screen Shots" src="" />
-
 | ![160 Import Itemz Screen Shots](https://github.com/user-attachments/assets/46f120e4-e7a0-4c8c-ac55-330ec11b3e82)|
 |:--------------------:|
 
@@ -136,7 +134,6 @@ Summary of imported Requirements Itemz data shall appear. Click on "OK" button.
 
 
 Verify that Itemz's Requirements Data has been imported successfully. 
-
 
 | ![190 Import Itemz Screen Shots](https://github.com/user-attachments/assets/f521a09f-ae01-421b-9eae-43edd812d29f)|
 |:--------------------:|
