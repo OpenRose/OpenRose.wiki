@@ -1,4 +1,4 @@
-As a user of OpenRose Requirements Management Tool one can easily import entire Baseline's data into new Project. Here are the step by step instructions on how to perform Project import.
+As a user of OpenRose Requirements Management Tool one can easily import entire Baseline's data into new Project. Here are the step by step instructions on how to perform Baseline import.
 
 Go to "Import" option
 
