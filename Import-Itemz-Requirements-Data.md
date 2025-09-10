@@ -92,5 +92,53 @@ Verify that Itemz's Requirements Data has been imported successfully.
 
 ## Importing between two existing Itemz
 
+Go to "Import" option
+| ![010 Import Project Screen Shots](https://github.com/user-attachments/assets/e289f6e3-03ef-4a9f-90ad-028840c8a339)|
+|:--------------------:|
+
+
+Select Requirements Itemz's JSON file to be imported into OpenRose. Generally, an export of Itemz's requirements data from OpenRose would produce such a JSON file that we are going to import.
+
+| ![020 Import Itemz Screen Shots](https://github.com/user-attachments/assets/86f44ce3-9eac-4ef6-9041-ad23466a5a41)|
+|:--------------------:|
+
+
+Verify that the import Record Type has been identified as "Itemz" and then select "Between two existing Itemz" option. Then click on "SELECT TARGET FIRST ITEMZ" button.
+
+| ![140 Import Itemz Screen Shots](https://github.com/user-attachments/assets/a69eb9de-8828-4203-9cbf-e530e3947ddf)|
+|:--------------------:|
+
+
+In a separate window, Identify target FIRST and SECOND Itemz records between which Requirements data shall be imported by it's ID 
+
+| ![150 Import Itemz Screen Shots](https://github.com/user-attachments/assets/22b81ff5-8350-4dce-aa14-ef04229ebdb2)|
+|:--------------------:|
+
+
+Select target FIRST Itemz from by providing it's ID and then click on "SUBMIT" button. 
+
+<img width="1297" height="642" alt="160 Import Itemz Screen Shots" src="" />
+
+| ![160 Import Itemz Screen Shots](https://github.com/user-attachments/assets/46f120e4-e7a0-4c8c-ac55-330ec11b3e82)|
+|:--------------------:|
+
+
+Verify that target FIRST and SECOND Itemz has been selected then click on "Import Now" button. 
+
+| ![170 Import Itemz Screen Shots](https://github.com/user-attachments/assets/470e56c6-dac5-44fe-a06a-9f7317992e05)|
+|:--------------------:|
+
+
+Summary of imported Requirements Itemz data shall appear. Click on "OK" button. 
+
+| ![180 Import Itemz Screen Shots](https://github.com/user-attachments/assets/8fe30d34-05f5-4f98-88a1-26ae0e290dd6)|
+|:--------------------:|
+
+
+Verify that Itemz's Requirements Data has been imported successfully. 
+
+
+| ![190 Import Itemz Screen Shots](https://github.com/user-attachments/assets/f521a09f-ae01-421b-9eae-43edd812d29f)|
+|:--------------------:|
 
 
