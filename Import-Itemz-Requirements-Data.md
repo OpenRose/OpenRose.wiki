@@ -8,7 +8,7 @@ Go to "Import" option
 |:--------------------:|
 
 
-Select Requirements ItemzType's JSON file to be imported into OpenRose. Generally, an export of ItemzType's requirements data from OpenRose would produce such a JSON file that we are going to import.
+Select Requirements Itemz's JSON file to be imported into OpenRose. Generally, an export of Itemz's requirements data from OpenRose would produce such a JSON file that we are going to import.
 
 | ![020 Import Itemz Screen Shots](https://github.com/user-attachments/assets/86f44ce3-9eac-4ef6-9041-ad23466a5a41)|
 |:--------------------:|
@@ -26,7 +26,7 @@ Select target ItemzType from by providing it's ID and then click on "SUBMIT" but
 |:--------------------:|
 
 
-Verify that target ItemzType has been select and chose true / false option for "Place imported data at the Bottom of existing child list". Then click on "Import Now" button. 
+Verify that target ItemzType has been selected and chose true / false option for "Place imported data at the Bottom of existing child list". Then click on "Import Now" button. 
 
 | ![050 Import Itemz Screen Shots](https://github.com/user-attachments/assets/fa693186-b70b-444f-9e51-604b880ec43e)|
 |:--------------------:|
@@ -44,4 +44,53 @@ Verify that Itemz's Requirements Data has been imported successfully.
 |:--------------------:|
 
 ## Importing under existing Itemz
+
+Go to "Import" option
+| ![010 Import Project Screen Shots](https://github.com/user-attachments/assets/e289f6e3-03ef-4a9f-90ad-028840c8a339)|
+|:--------------------:|
+
+
+Select Requirements Itemz's JSON file to be imported into OpenRose. Generally, an export of Itemz's requirements data from OpenRose would produce such a JSON file that we are going to import.
+
+| ![020 Import Itemz Screen Shots](https://github.com/user-attachments/assets/86f44ce3-9eac-4ef6-9041-ad23466a5a41)|
+|:--------------------:|
+
+
+Verify that the import Record Type has been identified as "Itemz" and then select "Under Existing ItemzType/Itemz" option. Then click on "SELECT TARGET ITEMZ" button.
+
+| ![080 Import Itemz Screen Shots](https://github.com/user-attachments/assets/6ab3c984-6287-4722-9b41-a904be694f2f)|
+|:--------------------:|
+
+In a separate window, Identify target Itemz under which Requirements data shall be imported by it's ID 
+
+| ![090 Import Itemz Screen Shots](https://github.com/user-attachments/assets/c3131ea1-cb0b-4dd2-88ae-990b2062de7f)|
+|:--------------------:|
+
+Select target Itemz from by providing it's ID and then click on "SUBMIT" button. 
+
+| ![100 Import Itemz Screen Shots](https://github.com/user-attachments/assets/21bb342c-db2c-4790-85e2-0b90a91ffc38)|
+|:--------------------:|
+
+Verify that target Itemz has been selected and chose true / false option for "Place imported data at the Bottom of existing child list". Then click on "Import Now" button. 
+
+| ![110 Import Itemz Screen Shots](https://github.com/user-attachments/assets/bf090bfa-7f8a-48bf-bcb0-e1e7b883cd91)|
+|:--------------------:|
+
+
+Summary of imported Requirements Itemz data shall appear. Click on "OK" button. 
+
+| ![120 Import Itemz Screen Shots](https://github.com/user-attachments/assets/e8f0f4a9-03af-45d2-95b7-9ba4dfa73673)|
+|:--------------------:|
+
+
+Verify that Itemz's Requirements Data has been imported successfully. 
+
+| ![130 Import Itemz Screen Shots](https://github.com/user-attachments/assets/48bac80f-8068-46d7-8216-5799af5ae2b3)|
+|:--------------------:|
+
+
+
+## Importing between two existing Itemz
+
+
 
