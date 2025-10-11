@@ -10,11 +10,14 @@ The GoTo functionality shall be accessible via the Web UI and shall support navi
 The GoTo feature shall support navigation to the following record types:
 
 - **Project**
-- **ItemzType**
-- **Itemz**
+- **Requirement ItemzType**
+- **Requirement Itemz (Including Orphaned Itemz)**
 - **Baseline**
-- **Baseline ItemzType**
-- **Baseline Itemz**
+- **Baseline Requirement ItemzType**
+- **Baseline Requirement Itemz**
+
+| ![010 Concept of GoTo ](https://github.com/user-attachments/assets/1e1e7792-12d6-4629-ab97-e9d4d8a0ae21)|
+|:--------------------:|
 
 Each of these record types shall be identifiable by a unique RecordID, and the system shall be capable of resolving and locating the corresponding record within the active repository.
 
