@@ -18,9 +18,8 @@ Click on image below to watch OpenRose Introduction Video.
 
 ### OpenRose Product Review
 
-<a href="https://crozdesk.com/it/requirements-management/openrose" target="_blank" title="OpenRose - software ratings and reviews on Crozdesk" > <img src="//embed.crozdesk.com/badges/v2/rating/openrose" width="180" height="95" alt="OpenRose Reviews" /> </a>
+<a href="https://crozdesk.com/it/requirements-management/openrose" target="_blank" title="OpenRose - software ratings and reviews on Crozdesk" > <img src="https://embed.crozdesk.com/badges/v2/rating/openrose" alt="OpenRose Reviews" /> </a>
 
-[![https://crozdesk.com/it/requirements-management/openrose](//embed.crozdesk.com/badges/v2/rating/openrose)](https://crozdesk.com/it/requirements-management/openrose)
 ---
 
 You will find following types of information in this Wiki Pages.
