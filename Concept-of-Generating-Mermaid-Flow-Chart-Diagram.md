@@ -121,5 +121,39 @@ We didn’t embed a graph component because that would have locked users into on
 
 ---
 
+# Mermaid Label Transformation
+
+Mermaid diagrams are a powerful way to visualize workflows directly in Markdown.  
+However, certain characters inside node labels can cause Mermaid to misinterpret the text, break rendering, or treat labels as HTML. To ensure diagrams render consistently across tools, we apply **Mermaid Label Transformation**.
+
+## Why Transformation Is Needed
+Mermaid’s parser reserves or interprets some characters in special ways:
+- **Quotes (`"`)** break string boundaries.
+- **Ampersands (`&`)** can be parsed as HTML entities.
+- **Angle brackets (`<` and `>`)** are treated as HTML tags.
+- **Brackets and braces (`[ ]`, `{ }`)** are reserved for node definitions.
+- **Percent sign (`%`)** can cause parsing errors in some Mermaid versions.
+- **Keyword `end`** (lowercase) is reserved in flowcharts and can break rendering.
+
+Without transformation, labels containing these characters may fail to render or produce unexpected results.
+
+## Transformation Rules
+We replace or adjust problematic characters with safe equivalents:
+
+| Original Character | Transformed Into | Reason |
+|--------------------|------------------|--------|
+| `"` (double quote) | `'` (single quote) | Prevents breaking string boundaries |
+| `&` (ampersand)    | `and`             | Avoids HTML entity parsing |
+| `<` (less than)    | `(`               | Prevents HTML tag interpretation |
+| `>` (greater than) | `)`               | Prevents HTML tag interpretation |
+| `%` (percent)      | `percent`         | Avoids parser errors |
+| `end` (lowercase)  | `END`             | Prevents reserved keyword conflict |
+| `[` or `{`         | `(`               | Avoids reserved node syntax |
+| `]` or `}`         | `)`               | Avoids reserved node syntax |
+
+_**Finally, **all labels are wrapped in double quotes** to ensure Mermaid treats them as strings.**_
+
+---
+
 ## Summary
 The **Mermaid Flow Chart Export** feature in OpenRose provides a lightweight, human‑readable visualization of hierarchy and trace data. It supports both live and baseline structures, ensures scope‑correct trace links, and outputs plain text that can be rendered in any Mermaid‑compatible environment. This design balances clarity, correctness, and usability across API and Web UI layers.
