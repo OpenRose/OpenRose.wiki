@@ -30,6 +30,18 @@ When unsaved changes exist:
   - If leaving, the service clears the dirty state and updates the UI to show the new view.  
   - If staying, the UI reverts to the current component and maintains the unsaved changes.  
 
+Below Diagram shows high level information about the process
+
+```mermaid
+flowchart TD
+    A[User initiates navigation or action] --> B{Central Service: Is record dirty?}
+    B -- No --> C[Proceed with navigation/action]
+    B -- Yes --> D[Show Stay On Page Alert]
+    D -- Stay on Page --> E[Cancel navigation, keep current view and unsaved changes]
+    D -- Leave the Page --> F[Discard changes, clear dirty state]
+    F --> G[Load new view / perform requested action]
+
+```
 ---
 
 ## Component-Level Integration
@@ -40,6 +52,37 @@ Each detail component (e.g., baselines, items, projects) integrates with the ser
 - **Child record creation** → marks the parent as dirty until saved.  
 
 This ensures that every user action updates the centralized service appropriately.
+
+Following diagram shows when different buttons will be in which state based on form's data modification actions.
+
+```mermaid
+flowchart TD
+    %% Start point
+    Start((Start)) --> Clean[Record Clean]
+
+    %% Initial button states
+    Clean --> SaveBtnClean[Save - Disabled]
+    Clean --> CancelBtnClean[Cancel - Disabled]
+    Clean --> CreateBtnClean[Create Child/Sibling - Enabled]
+    Clean --> DeleteBtnClean[Delete - Enabled]
+
+    %% User modifies record
+    Clean --> Modify[User modifies record]
+    Modify --> Dirty[Record Dirty]
+
+    %% Dirty button states
+    Dirty --> SaveBtnDirty[Save - Enabled]
+    Dirty --> CancelBtnDirty[Cancel - Enabled]
+    Dirty --> CreateBtnDirty[Create Child/Sibling - Disabled]
+    Dirty --> DeleteBtnDirty[Delete - Disabled]
+
+    %% User saves or cancels
+    SaveBtnDirty --> SaveAction[User saves changes]
+    CancelBtnDirty --> CancelAction[User cancels changes]
+
+    SaveAction --> Clean
+    CancelAction --> Clean
+```
 
 ### Action buttons behavior
 
