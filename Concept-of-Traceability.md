@@ -80,6 +80,7 @@ Key rules and behaviours
 - Unicode: The label accepts Unicode characters, but characters that break downstream consumers (Mermaid diagrams, pipe-delimited formats) are sanitized on export/diagram generation.
 - Direction-agnostic editing: TraceLabel can be created or modified from either side of the trace — i.e., the user updating the Parent or the Child may edit the label. The label belongs to the trace relationship, not to either item.
 - Storage: TraceLabel is persisted on the trace join record in the main repository tables and on baseline trace records (baseline snapshots store the label as part of the baseline).
+- Deleting a Requirement Trace link will be processed on the basis of FromTrace and ToTrace requirement IDs only. OpenRose system shall not check for the value of TraceLabel while identifying Trace Link that shall be deleted permanently. TraceLabel value is ignored even though it's provided as input by user / system performing deletion of the same.
 - Backwards compatibility: Adding an optional TraceLabel is backward-compatible — older clients can still send/receive traces without a label. New clients and server-side code will handle the optional label when present.
 
 TraceLabel in baselines and copies
