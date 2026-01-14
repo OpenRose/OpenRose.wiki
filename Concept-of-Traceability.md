@@ -69,12 +69,12 @@ In the initial versions of OpenRose, we don’t expect trace relationship to be 
 
 OpenRose will support optional TraceLabel to every trace (link) between two requirement items. TraceLabel is a short Unicode string (maximum 32 characters) that lets users capture the purpose or intent of the link (for example: "Implemented by", "Depends on", "Verified by", "Related to"). The label is stored with the trace, exported with repository/baseline data, and shown in traceability views and diagrams.
 
-Why this helps
+*Why this helps*
 - Provides at-a-glance context for a trace without opening the linked items.
 - Improves traceability reports, diagram labels, and exports.
 - Lets users and stakeholders quickly understand the nature of an association (e.g. design → implementation relationships).
 
-Key rules and behaviours
+*Key rules and behaviours*
 - Optional: TraceLabel may be omitted (null).
 - Length: TraceLabel is limited to 32 characters. Systems will trim and/or truncate values beyond this limit when necessary.
 - Unicode: The label accepts Unicode characters, but characters that break downstream consumers (Mermaid diagrams, pipe-delimited formats) are sanitized on export/diagram generation.
@@ -83,23 +83,37 @@ Key rules and behaviours
 - Deleting a Requirement Trace link will be processed on the basis of FromTrace and ToTrace requirement IDs only. OpenRose system shall not check for the value of TraceLabel while identifying Trace Link that shall be deleted permanently. TraceLabel value is ignored even though it's provided as input by user / system performing deletion of the same.
 - Backwards compatibility: Adding an optional TraceLabel is backward-compatible — older clients can still send/receive traces without a label. New clients and server-side code will handle the optional label when present.
 
-TraceLabel in baselines and copies
+without a label. New clients and server‑side code will handle the optional label when present.  
+
+*Update behavior for TraceLabel*
+
+When updating existing traces (via manual edit, API, or bulk import), OpenRose enforces explicit handling of TraceLabel to prevent accidental data loss:
+
+| Scenario | User Input for `TraceLabel` | Result in Repository |
+|----------|-----------------------------|----------------------|
+| **1. Preserve** | No value passed | Existing TraceLabel is preserved (unchanged). |
+| **2. Replace** | New non‑null value passed | Existing TraceLabel is updated with the new value. |
+| **3. Remove** | Explicit `null` passed | Existing TraceLabel is cleared and stored as null. |
+
+**Rule:** Users must explicitly pass either a new value or `null` to change the TraceLabel. If no value is provided, OpenRose will not overwrite the database field. This ensures stability and prevents accidental loss of meaningful labels, which could otherwise be time‑consuming to restore manually.
+
+*TraceLabel in baselines and copies*
 - Baseline snapshots capture TraceLabel for all traces that are internal to the baseline (i.e., both ends are included in the baseline). This preserves context as of the snapshot creation time.
 - Copying projects, items, types or baselines: when traces are copied, the TraceLabel is copied into the new target trace records so copy operations preserve label metadata.
 - Baseline traces are stored on BaselineItemzJoinItemzTrace records with the label preserved.
 
-Import & export JSON
+*Import & export JSON*
 - Export JSON now includes optional TraceLabel fields for:
   - ItemzTraceExportNode (live traces)
   - BaselineItemzTraceExportNode (baseline traces)
 - The JSON schema enforces maxLength: 32 for TraceLabel. Exporters include trace labels when non-empty. Importers map baseline trace labels through Baseline→Itemz transform utilities and pass TraceLabel into trace creation.
 - Bulk import: when importing large sets you may optionally skip per-trace validation to maintain throughput; server will still normalize/truncate labels as configured.
 
-Mermaid diagrams and other renderers
+*Mermaid diagrams and other renderers*
 - The Mermaid exporter includes TraceLabel as an edge label. It sanitizes and truncates the label to ensure valid Mermaid syntax.
 - Sanitation includes removing newlines, replacing pipes (which conflict with |label| delimiters), and escaping or substituting certain special characters. The final label shown in the diagram is a safe, trimmed representation.
 
-Best-practices and guidance for users
+*Best-practices and guidance for users*
 - Keep labels concise (<= 32 chars) and focused on the purpose of the trace.
 - Use consistent wording across a project (e.g., use "Implemented by" vs "Implemented" consistently) to make trace reports and diagrams readable.
 - Avoid including long descriptions in the trace label; use item descriptions or comments for longer context.
