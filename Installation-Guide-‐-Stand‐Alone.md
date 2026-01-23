@@ -40,14 +40,31 @@ Before you begin, ensure:
 
 ## 🔽 Step 1: Install .NET Runtime (Version 9.x)
 
-OpenRose runs on **.NET Core 9.x**.
+OpenRose runs on **.NET Core 10.x**.
 
-- Download the **.NET 9.0 x64 Runtime** from the .NET official site.
+- Download the **.NET 10.0 x64 Runtime** from the .NET official site.
 - Run the installer and follow the prompts.
 - Confirm installation by running:
   ```bash
   dotnet --version
   ```
+One can also install .NET Runtime using **winget** which is available in windows environment. You can search for available version of .NET Runtime and install it. For example, to install .NET Runtime 10 one can use following command to search available packages
+
+```bash
+winget search ".NET Runtime"
+
+```
+
+and then install identified package using 
+
+```bash
+winget install -e --id Microsoft.DotNet.Runtime.10
+
+```
+Following image shows how to search and then install desired package for .NET Runtime
+
+<img width="934" height="376" alt="Winget Installing DotNet Runtime" src="https://github.com/user-attachments/assets/e6537944-2544-43d4-8f66-c90f039f07cd" />
+
 
 > 💡 If you plan to host OpenRose on IIS later, install the **Hosting Bundle** instead.
 
@@ -63,6 +80,24 @@ OpenRose uses **SQL Server** as its backend database.
 - Use **Windows Authentication** during setup.
 - Note your **SQL Server instance name** (e.g., `BAGHEERA\SQLExpress`).
 
+Using **winget** to search and then install **SQL Server Express**
+
+```bash
+winget search "SQL Server"
+
+```
+
+and then install identified package using 
+
+```bash
+winget install -e --id Microsoft.SQLServer.2022.Express
+
+```
+Following image shows how to search and then install desired package for **SQL Server Express**
+
+<img width="1240" height="663" alt="Winget Installing SQL Server Express" src="https://github.com/user-attachments/assets/192c8636-1c32-43a9-ae43-2ecc048812c1" />
+
+
 ---
 
 
@@ -73,6 +108,26 @@ SSMS helps you manage and verify your SQL Server setup.
 - Download SSMS from here.
 - Install using the same Windows account used for SQL Server.
 - Launch SSMS and connect to your instance using **Windows Authentication**.
+
+
+Using **winget** to search and then install **SQL Server Management Studio**
+
+```bash
+winget search "SQL Server"
+
+```
+
+and then install identified package using 
+
+```bash
+winget install -e --id Microsoft.SQLServerManagementStudio.22
+
+```
+Following image shows how to search and then install desired package for **SQL Server Management Studio**
+
+
+<img width="1259" height="649" alt="Winget Installing SQL Server Management Studio" src="https://github.com/user-attachments/assets/f56d0e31-b4fa-4c7a-9cc8-93cd11abab57" />
+
 
 ---
 
