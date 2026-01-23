@@ -1,6 +1,3 @@
-
-Design Decisions of Diff in Export and Import JSON
-
 ## Overview
 OpenRose provides robust support for both importing and exporting repository data. While these operations may seem symmetrical, they serve distinct purposes and therefore use different Data Transfer Objects (DTOs). This separation ensures clarity, consistency, and flexibility when handling complex repository structures such as projects, item types, itemz, baselines, and trace links.
 
