@@ -38,17 +38,20 @@ Before you begin, ensure:
 ---
 
 
-## 🔽 Step 1: Install .NET Runtime (Version 9.x)
+## 🔽 Step 1: Install .NET and ASP .NET Core Runtimes (Version 9.x)
 
-OpenRose runs on **.NET Core 10.x**.
+OpenRose runs on **.NET Core 9.x**.
 
-- Download the **.NET 10.0 x64 Runtime** from the .NET official site.
+- Download the **.NET 9.0 x64 Runtime** from the .NET official site.
 - Run the installer and follow the prompts.
 - Confirm installation by running:
   ```bash
   dotnet --version
   ```
-One can also install .NET Runtime using **winget** which is available in windows environment. You can search for available version of .NET Runtime and install it. For example, to install .NET Runtime 10 one can use following command to search available packages
+- Download the **ASP.NET Core 9.0 x64 Runtime** from the .NET official site.
+- Run the installer and follow the prompts.
+
+One can also install .NET Runtime using **winget** which is available in windows environment. You can search for available version of .NET Runtime and install it. For example, to install .NET Runtime 9 one can use following command to search available packages
 
 ```bash
 winget search ".NET Runtime"
@@ -58,18 +61,34 @@ winget search ".NET Runtime"
 and then install identified package using 
 
 ```bash
-winget install -e --id Microsoft.DotNet.Runtime.10
+winget install -e --id Microsoft.DotNet.Runtime.9
 
 ```
 Following image shows how to search and then install desired package for .NET Runtime
 
-<img width="934" height="376" alt="Winget Installing DotNet Runtime" src="https://github.com/user-attachments/assets/e6537944-2544-43d4-8f66-c90f039f07cd" />
+<img width="908" height="394" alt="Winget Installing DotNet Runtime 9" src="https://github.com/user-attachments/assets/4a14fed1-ecc0-49ec-9c9a-daeebd939ceb" />
+
+Using **winget** to search and then install **ASP .NET Runtime**
+
+```bash
+winget search "ASP.NET"
+
+```
+
+and then install identified package using 
+
+```bash
+winget install -e --id Microsoft.DotNet.AspNetCore.9
+
+```
+Following image shows how to search and then install desired package for **ASP.NET Core Runtime**
+
+<img width="1151" height="536" alt="Winget Installing ASP  NET Core 9" src="https://github.com/user-attachments/assets/a19db82b-3fdc-41ef-8059-d174f9b57a89" />
 
 
 > 💡 If you plan to host OpenRose on IIS later, install the **Hosting Bundle** instead.
 
 ---
-
 
 ## 🗃️ Step 2: Install SQL Server Express Edition
 
