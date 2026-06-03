@@ -101,7 +101,7 @@ This separation shall offer several architectural advantages. Organisations can 
 
 Most importantly, this distributed approach shall not change how Enhanced Start‑Up Mode behaves. If **APISettings** is configured, the Web UI shall always start in API‑Connected Mode, regardless of whether the API is on the same machine or a remote server. If the API is unreachable, the Web UI shall not silently fall back to another mode — it shall remain consistent with the administrator’s configuration and OpenRose WebUI Home page shall show clear message indicating status of connecting to API server. This ensures predictable behaviour, clear access boundaries, and a deployment model that scales cleanly across diverse environments.
 
-## **What is the real purpose of hosting JSON Data file on the server? **
+## **What is the real purpose of hosting JSON Data file on the server?**
 
 
 Hosting JSON data files on the server serves a very specific and powerful purpose: it allows organisations to share **controlled, read‑only snapshots** of their requirements with users who should *not* have access to the live API or database. By placing exported JSON files in the server’s configured **OfflineContent** folder, OpenRose shall provide a safe, consistent way for subcontractors, external reviewers, or partner organisations to view requirements without exposing sensitive infrastructure. This ensures that users can see exactly the data they are meant to see — no more, no less — while the organisation maintains full control over what is shared and when it is updated.
