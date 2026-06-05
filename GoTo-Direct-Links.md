@@ -69,6 +69,26 @@ In the address bar of your browser window, provide GoTo Direct Link for a **Base
 | ![390_OpenRose_GoTo_Guide](https://github.com/user-attachments/assets/9355499f-1d7b-4110-8db5-2c3b27210260)|
 |:--------------------:|
 
+## Direct GoTo Link with view as TreeView parameter
+
+In the address bar of your browser window, provide GoTo Direct Link containing view as TreeView in parameter and press enter.
+
+| ![430_GoTo_With_TreeView_Parameter](https://github.com/user-attachments/assets/4f9ebe6e-80cc-4e0c-a291-6058abcbe32c) |
+|:--------------------:|
+
+Found record is now loaded in TreeView based on it's Record Type
+
+| ![440_Record_in_TreeView](https://github.com/user-attachments/assets/b2b83b2a-4fe8-4ff9-88fa-fc5c891349b0) |
+|:--------------------:|
+
+## Baseline Requirement Item Direct GoTo Link
+
+In the address bar of your browser window, provide GoTo Direct Link for a **Baseline Requirement Item** with it's 'RecordId' as parameter and press enter.
+
+| ![390_OpenRose_GoTo_Guide](https://github.com/user-attachments/assets/9355499f-1d7b-4110-8db5-2c3b27210260)|
+|:--------------------:|
+
+
 **Baseline Requirement Item** record will be found and displayed in 'Detail View' as per below example
 
 | ![400_OpenRose_GoTo_Guide](https://github.com/user-attachments/assets/31c0138d-5f19-413b-a64c-c2e7322c5c33)|
