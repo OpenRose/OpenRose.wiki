@@ -239,7 +239,38 @@ Use command‑line overrides:
 ```
 dotnet OpenRose.WebUI.dll --APISettings:BaseUrl=https://api.example.com
 ```
-## **9. Summary**
+## **9. Explanation Diagram**
+
+```mermaid
+flowchart TD
+
+    A[Application Starts] --> B[Load appsettings.json]
+    B --> C[Load environment-specific appsettings file]
+    C --> D[Apply Environment Variables]
+    D --> E[Apply Command-line Arguments]
+
+    E --> F[Normalize configuration values]
+
+    F --> G[Check APISettings.BaseUrl]
+    F --> H[Check OfflineContent.StorageFolder]
+
+    G --> I{BaseUrl empty?}
+    H --> J{StorageFolder empty?}
+
+    I -- No --> K[ApiAvailable = true]
+    I -- Yes --> L[ApiAvailable = false]
+
+    J -- No --> M[OfflineAvailable = true]
+    J -- Yes --> N[OfflineAvailable = false]
+
+    %% Startup mode overview (conceptual)
+    O[Default Startup Mode Options In the Order of Presidence] --> P[1. API Mode]
+    O --> Q[2. Offline JSON Mode]
+    O --> R[3. Client JSON Mode]
+```
+
+
+## **10. Summary**
 
 OpenRose now supports a modern, flexible configuration system that:
 
@@ -250,4 +281,6 @@ OpenRose now supports a modern, flexible configuration system that:
 - Enables API mode, offline mode, or hybrid deployments  
 
 This enhancement significantly improves the reliability and usability of OpenRose in enterprise environments.
+
+
 
