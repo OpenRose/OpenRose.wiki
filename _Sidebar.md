@@ -83,11 +83,18 @@
   <br />
 
 * [[Design Decision of BaselineHierarchy]]
-* [[Orphaned Itemz]]
-* [[Orphaned Itemz]]
+* [[Design Decision of Baselining]]
+* [[Design Decision of Field Metadata]]
+* [[Design Decision of Hierarchy]]
 * [[Design Decision of BaselineHierarchy]]
-* [[Design Decision of BaselineHierarchy]]
-* [[Design Decision of BaselineHierarchy]]
+* [[Design Decision of Itemz Association]]
+* [[Design Decision ‐ API Vesion Check Service]]
+* [[Design Decision ‐ Using POST for retrieving Itemz Collection instead of GET]]
+* [[Design Decisions of Baselining and Traceability]]
+* [[Design Decisions of Diff in Export and Import JSON]]
+* [[Design Decisions of Diff in Export and Import JSON]]
+* [[Design Decisions of Diff in Export and Import JSON]]
+
 
 
 
