@@ -3,7 +3,7 @@
   <br>
 
   <details>
-    <summary>🔵 Science Concepts</summary>
+    <summary>Concept of baselining</summary>
     <ul>
       <li>[[Concept of Baselining]]</li>
       <li>[[Concept of Copy Requirements]]</li>
