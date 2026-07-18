@@ -28,4 +28,33 @@
 <hr>
 
 <!-- SECTION 2: USER GUIDE -->
+<details>
+  <summary><b>📖 User Guide (Click to expand)</b></summary>
+  <br>
+* [[Create Baseline by Cloning]]
+* [[Create Baseline by ItemzType]]
+* [[Create Baseline by Project]]
+* [[Create Copy of Project]]
+* [[Create Copy of Requirements]]
+* [[Create Itemz Change History]]
+* [[Create Itemz Trace]]
+* [[Create New Itemz]]
+* [[Create New ItemzType]]
+* [[Create New Project]]
+* [[Custom Style- Two Columns in Description]]
+* [[Delete Baseline]]
+* [[Delete Itemz]]
+* [[Delete Itemz Trace]]
+* [[Delete ItemzType]]
+* [[Delete Project]]
+* [[Delete ItemzType]]
+* [[Export Baseline Itemz Requirements Data]]
+* [[Export Baseline ItemzType Requirements Data]]
+* [[Export Baseline Requirements Data]]
+* [[Export Itemz Requirements Data]]
+* [[Export ItemzType Requirements Data]]
+* [[Export Project Requirements Data]]
 
+</details>
+
+<hr>
