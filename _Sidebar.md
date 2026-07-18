@@ -9,7 +9,7 @@
 
 * [[Concept of Baselining]]
 * [[Concept of Copy Requirements]]
-* [[Concept of Enhanced Start-Up Mode]]
+* [[Concept of Enhanced Start‐Up Mode]]
 * [[Concept of Estimation Roll-Ups]]
 * [[Concept of Exporting Data from OpenRose]]
 * [[Concept of Generating Mermaid Flow Chart Diagram]]
