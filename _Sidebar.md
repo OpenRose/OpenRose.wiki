@@ -4,7 +4,7 @@
 
 <!-- SECTION 1: CONCEPTS -->
 <details>
-  <summary><b>📂 Concepts (Click to expand)</b></summary>
+  <summary><b>📂 Concepts </b></summary>
   <br />
 
 * [[Concept of Baselining]]
@@ -29,7 +29,7 @@
 
 <!-- SECTION 2: USER GUIDE -->
 <details>
-  <summary><b>📖 User Guide (Click to expand)</b></summary>
+  <summary><b>📖 User Guide </b></summary>
   <br />
 
 * [[Create Baseline by Cloning]]
@@ -42,7 +42,7 @@
 * [[Create New Itemz]]
 * [[Create New ItemzType]]
 * [[Create New Project]]
-* [[Custom Style- Two Columns in Description]]
+* [[Custom Style ‐ Two Columns in Description]]
 * [[Delete Baseline]]
 * [[Delete Itemz]]
 * [[Delete Itemz Trace]]
@@ -79,7 +79,7 @@
 
 <!-- SECTION 3: Design Decisions -->
 <details>
-  <summary><b>🧠 Design Decisions (Click to expand)</b></summary>
+  <summary><b>🧠 Design Decisions </b></summary>
   <br />
 
 * [[Design Decision of BaselineHierarchy]]
