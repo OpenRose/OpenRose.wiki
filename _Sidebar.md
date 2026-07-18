@@ -31,6 +31,7 @@
 <details>
   <summary><b>📖 User Guide (Click to expand)</b></summary>
   <br />
+
 * [[Create Baseline by Cloning]]
 * [[Create Baseline by ItemzType]]
 * [[Create Baseline by Project]]
