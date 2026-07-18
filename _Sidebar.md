@@ -15,7 +15,7 @@
 * [[Concept of Generating Mermaid Flow Chart Diagram]]
 * [[Concept of GoTo]]
 * [[Concept of Hierarchy]]
-* [[Concept of Concept of Importing Data into OpenRose]]
+* [[Concept of Importing Data into OpenRose]]
 * [[Concept of ItemType]]
 * [[Concept of Project]]
 * [[Concept of Stay On Alert Page]]
