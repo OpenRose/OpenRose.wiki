@@ -62,11 +62,32 @@
 * [[Import Baseline Itemz Requirements Data]]
 * [[Import Baseline ItemzType Requirements Data]]
 * [[Import Baseline Requirements Data]]
-* [[Import Baseline Requirements Data]]
-* [[Import Baseline Requirements Data]]
-* [[Import Baseline Requirements Data]]
-
+* [[Import Itemz Requirements Data]]
+* [[Import ItemzType Requirements Data]]
+* [[Import Project Requirements Data]]
+* [[Installation Guide ‐ Stand‐Alone]]
+* [[Installation – Override default Settings via Environment Variables]]
+* [[Move Itemz Between]]
+* [[Move Itemz Under]]
+* [[Move ItemzType Between]]
+* [[Move ItemzType Under]]
+* [[Orphaned Itemz]]
 
 </details>
 
 <hr>
+
+<!-- SECTION 3: Design Decisions -->
+<details>
+  <summary><b>🧠 Design Decisions (Click to expand)</b></summary>
+  <br />
+
+* [[Design Decision of BaselineHierarchy]]
+* [[Orphaned Itemz]]
+* [[Orphaned Itemz]]
+* [[Design Decision of BaselineHierarchy]]
+* [[Design Decision of BaselineHierarchy]]
+* [[Design Decision of BaselineHierarchy]]
+
+
+
