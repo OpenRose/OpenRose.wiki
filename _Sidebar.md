@@ -5,7 +5,7 @@
 <!-- SECTION 1: CONCEPTS -->
 <details>
   <summary><b>📂 Concepts (Click to expand)</b></summary>
-  <br>
+  <br />
 
 * [[Concept of Baselining]]
 * [[Concept of Copy Requirements]]
@@ -30,7 +30,7 @@
 <!-- SECTION 2: USER GUIDE -->
 <details>
   <summary><b>📖 User Guide (Click to expand)</b></summary>
-  <br>
+  <br />
 * [[Create Baseline by Cloning]]
 * [[Create Baseline by ItemzType]]
 * [[Create Baseline by Project]]
