@@ -15,6 +15,30 @@ Keywords: swipe gesture, touch devices, Blazor Server, MudBlazor, touch navigati
 - Vertical scrolling remains the same; the swipe detection algorithm is tolerant to avoid accidental triggers.
 - Desktop mouse users still click visible Next / Previous controls; mouse behavior and clicks are unaffected.
 
+## A short, human story: what the user sees
+- You open the TreeView and tap a node (for example a requirement).
+- The read-only detail pane for that item opens.
+- If you swipe left with one finger over the pane, the pane animates to the next item (like turning a page).
+- If you swipe right, you go back to the previous item.
+- If you pinch with two fingers, the page zooms normally (pinch-to-zoom is unaffected).
+- If you use a mouse, all buttons and clicks still work exactly the same — no change.
+
+## What happens behind the scenes (visualized)
+Think of the read-only pane as a little stage. The stage has an invisible listener that watches for touch activity. Here’s the story of a single swipe:
+
+1. The audience member (your finger) touches down on the stage (touchstart).
+2. The stage quietly remembers where that touch began (x/y coordinates and time).
+3. As the finger moves, the stage watches movement, but does not immediately interrupt the browser. It waits to see if this is a real horizontal swipe rather than a small drift.
+4. If the finger moves horizontally enough (beyond a modest “early” threshold) and is mostly horizontal rather than vertical, the stage steps in and tells the browser “don’t handle this gesture as a back/forward history swipe”. It does this only for this particular finger and only while the gesture is active.
+5. When the finger lifts (touchend), the stage checks the full movement and how long it took. If the movement is large and fast enough (a real swipe), the stage notifies the C# Blazor component that a left or right swipe happened.
+6. The Blazor component handles that call and navigates to the next or previous item (the same code the existing Next/Previous buttons use).
+7. If at any time multiple fingers appear (two-finger pinch), the stage ignores the gesture so pinch-to-zoom and other multi-finger behaviors remain untouched.
+
+## Why this approach?
+- We avoided intercepting mouse/pointer events because doing so can break normal desktop clicks. It’s critical that desktop users never lose click behavior.
+- We avoid permanently blocking browser default behaviors (zoom/scroll). Instead, we prevent the default only while a specific single-finger horizontal gesture is happening and only when we are confident the user intends a horizontal swipe.
+- Dynamic prevention lets us stop browser back/forward only when relevant, and only for the active gesture. That keeps the rest of the browsing experience natural.
+
 ## Supported record types
 - Project (and ProjectReadOnlyComponentForJson)
 - Requirement Item Type (ItemzType and ItemzTypeReadOnlyComponentForJson)
@@ -50,6 +74,12 @@ Keywords: swipe gesture, touch devices, Blazor Server, MudBlazor, touch navigati
     - Vertical restraint (max vertical drift) — default 120px.
     - Allowed time (max duration of swipe) — default 600ms.
   - The library avoids setPointerCapture and avoids pointer/mouse handling to keep clicks working.
+
+## Developer’s view: key decisions and trade-offs
+- Touch-only (no mouse/pointer): this prevents interfering with mouse clicks but requires devices that report touch properly. Desktop mouse users see no change.
+- Dynamic prevention of default: necessary to stop the browser handling horizontal swipes as back/forward. We do this carefully and only during single-finger horizontal gestures.
+- No pointer capture: pointer capture can break child element clicks; we avoided it.
+- Sensitivity tuning: the default values are a compromise. They minimize accidental triggers yet keep swipes responsive. If your user testing shows a lot of false positives or missed swipes, tune threshold or allowedTime in the JS.
 
 ## Accessibility & fallback
 - Visible Next/Previous buttons and keyboard navigation remain available as primary fallbacks.
