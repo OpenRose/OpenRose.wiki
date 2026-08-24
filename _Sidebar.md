@@ -93,6 +93,7 @@
 * [[Design Decision ‐ Using POST for retrieving Itemz Collection instead of GET]]
 * [[Design Decisions of Baselining and Traceability]]
 * [[Design Decisions of Diff in Export and Import JSON]]
+* [[Design Decision ‐ Refresh Recovery Architecture for Server Data File views]]
 * [[Relationship ‐ Projects and ItemzType]]
 * [[SQL ‐ Hierarchy Data Validation Script]]
 * [[SQL ‐ Script to add IIS APP Pool user in SQL Server Database]]
