@@ -89,6 +89,7 @@
 * [[Design Decision of BaselineHierarchy]]
 * [[Design Decision of Itemz Association]]
 * [[Design Decision ‐ API Vesion Check Service]]
+* [[Design Decision ‐ Rendering Custom TAGS::: Tokens Inside Description Previews]]
 * [[Design Decision ‐ Swipe Gesture Navigation for Touch Screen Devices]]
 * [[Design Decision ‐ Using POST for retrieving Itemz Collection instead of GET]]
 * [[Design Decisions of Baselining and Traceability]]
