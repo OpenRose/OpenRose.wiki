@@ -86,7 +86,6 @@
 * [[Design Decision of Baselining]]
 * [[Design Decision of Field Metadata]]
 * [[Design Decision of Hierarchy]]
-* [[Design Decision of BaselineHierarchy]]
 * [[Design Decision of Itemz Association]]
 * [[Design Decision ‐ API Vesion Check Service]]
 * [[Design Decision ‐ Rendering Custom TAGS::: Tokens Inside Description Previews]]
